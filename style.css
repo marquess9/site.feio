@@ -1,0 +1,113 @@
+/*Corpo do site*/
+body{
+    margin: 0;
+    font-family: cursive;
+    background-color: darkolivegreen;
+}
+
+/*Cabeçalho*/
+header{
+    background-color: brown;
+    padding: 2px;
+    text-align: center;
+}
+
+/*Menu*/
+nav{
+   margin-top: 10px;
+}
+
+nav a {
+    color: yellow;
+    text-decoration: none;
+    margim: 10px;
+}
+
+nav a:houver{
+    text-decoration: darkkhaki;
+    color:darkcyan
+}
+
+/*Conteúdo Principal*/
+main{
+    padding: 15px;
+}
+
+/*Seções*/
+section{
+    background-color: darkorchid;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 50px;
+}
+
+/*Títulos*/
+h1{
+    margim: 40px;
+    color:red
+    font- size: 60px;
+    transform: rotate(-5deg);
+}
+h2{
+    color: currentColor;
+}
+
+/*Listas*/
+ul,ol{
+     padding-left: 2px;
+}
+
+/*Imagens*/
+img{
+    max-width: 100%;
+    border-collapse: collapse;
+}
+th,td{
+    border: 5px solid;
+    padding: 4px;
+    text-align: left;
+}
+
+th{
+    background-color: navy;
+}
+
+/*Formulário*/
+form{
+    display: block;
+}
+input,textarea{
+    width: 5%;
+    padding: 7px;
+    margin-bottom: 1px;
+    border: 0cqi;
+    border-radius: initial;
+}
+
+/*Rodapé*/
+footer{
+    background-color: brown;
+    color: beige;
+    text-align: start;
+    padding: unset;
+}
+ 
+/*Botão*/
+button{
+    background-color: blanchedalmond;
+    color: color-mix(in xyz, color percentage, color percentage);
+    padding: 0cqw;
+    border: coral;
+    border-radius: 10px;
+    cursor: default;
+}
+button:hover{
+    background-color: grey;
+    color:brown;
+}
+
+
+
+
+
+
